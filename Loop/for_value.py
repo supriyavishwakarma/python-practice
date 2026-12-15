@@ -1,0 +1,4 @@
+veggies = ["potato", "brinjial", "ladyfinger", "cucumber"]
+
+for val in veggies:
+    print(val)

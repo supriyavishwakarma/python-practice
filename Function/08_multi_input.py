@@ -1,3 +1,6 @@
+#print(average)
+
+#Function defination 
 def avg():
     a = int(input("Enter your number: "))
     b = int(input("Enter your number: "))
@@ -7,6 +10,9 @@ def avg():
     print(average)
 
 avg()
+print("Thank you ")
 avg()
+print("Thank you")
 avg()
+print("Thank you")
 avg()    
